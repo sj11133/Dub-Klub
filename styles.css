@@ -258,3 +258,25 @@ img { max-width: 100%; display: block; }
   .look-grid, .colorway-grid, .shop-grid, .planner-grid, .sticker-pricing { grid-template-columns: 1fr; }
   .section { padding: 52px 18px; }
 }
+
+/* ---------- Available now / waitlist (Dec 2026 conversion fix) ---------- */
+.hero-status { margin-top: 20px; max-width: 560px; display: grid; gap: 8px; }
+.hero-status p { color: var(--cream-dim); font-size: 15px; border-left: 3px solid var(--orange); padding-left: 12px; }
+.hero-status strong { color: var(--cream); }
+.buy-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 34px; }
+.buy-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; background: var(--ink-2); display: flex; flex-direction: column; }
+.buy-card h3 { font-size: 21px; margin-top: 4px; }
+.buy-btn { margin-top: 16px; align-self: flex-start; }
+.waitlist-form { margin-top: 30px; max-width: 520px; display: grid; gap: 14px; }
+.waitlist-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; }
+.waitlist-form input { padding: 13px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--ink); color: var(--cream); font: inherit; font-size: 16px; }
+.waitlist-form input:focus { outline: 2px solid var(--orange); outline-offset: 1px; }
+.waitlist-form button { justify-self: start; cursor: pointer; }
+.form-note { font-size: 13px; color: var(--cream-dim); }
+.section-cta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+.subhead { font-size: 20px; margin-top: 8px; }
+.proof-head { margin-top: 22px; }
+.planner-card { display: flex; flex-direction: column; }
+.planner-card .buy-btn { margin-top: auto; padding-top: 0; }
+.planner-card p { margin-bottom: 16px; }
+@media (max-width: 900px) { .buy-grid { grid-template-columns: 1fr; } }
