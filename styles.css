@@ -280,3 +280,4 @@ img { max-width: 100%; display: block; }
 .planner-card .buy-btn { margin-top: auto; padding-top: 0; }
 .planner-card p { margin-bottom: 16px; }
 @media (max-width: 900px) { .buy-grid { grid-template-columns: 1fr; } }
+.preview-btn { margin-top: 10px; align-self: flex-start; font-size: 14px; padding: 10px 18px; }
