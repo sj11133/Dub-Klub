@@ -84,7 +84,7 @@ const PRODUCTS = [
 document.getElementById("shopGrid").innerHTML = PRODUCTS.map(
   (p) => `
   <article class="product-card">
-    ${p.img ? `<img class="product-img" src="${p.img}" alt="Dub Klub ${p.name} — catalog photo" loading="lazy">` : ""}
+    ${p.img ? `<img class="product-img protected-img" src="${p.img}" alt="Dub Klub ${p.name} — watermarked catalog preview, © Dub Phi Industries, LLC" loading="lazy" draggable="false">` : ""}
     <p class="product-cat">${p.cat}</p>
     <h3>${p.name}</h3>
     <p class="product-desc">${p.desc}</p>
@@ -114,3 +114,8 @@ document.getElementById("stickerGrid").innerHTML = STICKERS.map(
     <span class="sticker-sub">${s.sub}</span>
   </div>`
 ).join("");
+
+/* Image protection deterrents: block right-click save / drag on catalog images.
+   Deterrent only — screenshots cannot be prevented by a website. */
+document.addEventListener("contextmenu",(e)=>{if(e.target.closest("img"))e.preventDefault();});
+document.addEventListener("dragstart",(e)=>{if(e.target.closest("img"))e.preventDefault();});
