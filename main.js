@@ -70,20 +70,21 @@ document.getElementById("colorwayGrid").innerHTML = COLORWAYS.map(
 
 /* ---------- Spring line shop (showcase — no checkout) ---------- */
 const PRODUCTS = [
-  { cat: "Streetwear", name: "Tee", price: "$53", desc: "Organic cotton tee, 0% spandex. The everyday uniform — soft, breathable, built to outlast fast fashion.", tag: "House price" },
-  { cat: "Streetwear", name: "Long Sleeve", price: "$63", desc: "Organic cotton long sleeve, 0% spandex. After-hours weight for cooler nights.", tag: "House price" },
-  { cat: "Streetwear", name: "Hoodie", price: "$93", desc: "The heavyweight. Organic cotton hoodie, cut for the night shift and the morning after.", tag: "House price" },
+  { cat: "Streetwear", name: "Tee", img: "images/tee.svg", price: "$53", desc: "Organic cotton tee, 0% spandex. The everyday uniform — soft, breathable, built to outlast fast fashion.", tag: "House price" },
+  { cat: "Streetwear", name: "Long Sleeve", img: "images/long-sleeve.svg", price: "$63", desc: "Organic cotton long sleeve, 0% spandex. After-hours weight for cooler nights.", tag: "House price" },
+  { cat: "Streetwear", name: "Hoodie", img: "images/hoodie.svg", price: "$93", desc: "The heavyweight. Organic cotton hoodie, cut for the night shift and the morning after.", tag: "House price" },
   { cat: "Streetwear", name: "Tank Top", price: "$32", desc: "Bamboo-blend tank, 0% spandex. Smooth, breathable, low friction against skin.", tag: "House price" },
   { cat: "Essentials", name: "Boxer Briefs", price: "$24", desc: "Bamboo-blend boxer briefs, low 5% stretch, fabric-covered waistband. Single pair.", tag: "Single · 3-pack $65" },
   { cat: "Essentials", name: "Panties", price: "$20", desc: "Bamboo-blend briefs, low 5% stretch, breathable and comfortable all day. Single pair.", tag: "Single · 3-pack $52" },
   { cat: "Essentials", name: "Bralette", price: "$42", desc: "Soft bralette in bamboo blend. Comfort first — no underwire, no digging.", tag: "House price" },
-  { cat: "Cold weather", name: "Knit Sweater", price: "$98", desc: "Organic knit sweater for fall and winter. Heavy, warm, made to age well.", tag: "Fall / winter" },
+  { cat: "Cold weather", name: "Knit Sweater", img: "images/sweater.svg", price: "$98", desc: "Organic knit sweater for fall and winter. Heavy, warm, made to age well.", tag: "Fall / winter" },
   { cat: "Cold weather", name: "Scarf", price: "$48", desc: "Organic scarf — the layer that finishes the fit.", tag: "Fall / winter" },
 ];
 
 document.getElementById("shopGrid").innerHTML = PRODUCTS.map(
   (p) => `
   <article class="product-card">
+    ${p.img ? `<img class="product-img" src="${p.img}" alt="Dub Klub ${p.name} — catalog photo" loading="lazy">` : ""}
     <p class="product-cat">${p.cat}</p>
     <h3>${p.name}</h3>
     <p class="product-desc">${p.desc}</p>
